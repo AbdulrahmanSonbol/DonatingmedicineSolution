@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="DonatingmedicineBLL/DonatingmedicineBLL.csproj" Id="214d0b5b-1937-4b9e-bda1-a86d493efcbd" />
+  <Project Path="DonatingmedicineDAL/DonatingmedicineDAL.csproj" Id="a96323d3-3e4f-4bf1-8865-d34871641e07" />
+  <Project Path="DonatingmedicinePL/DonatingmedicinePL.csproj" />
+</Solution>

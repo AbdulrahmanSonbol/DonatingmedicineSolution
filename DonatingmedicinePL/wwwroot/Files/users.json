@@ -1,0 +1,12 @@
+[
+  {
+    "FullName": "Abdulrahman Sonbol",
+    "Email": "Abdulrahman@medicine.com",
+    "Password": "113",
+    "Address": "Damro",
+    "City": "El-Mahala",
+    "UserType": 0,
+    "CreatedAt": "2026-01-01T00:00:00",
+    "IsDeleted": false
+  }
+]

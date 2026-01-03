@@ -1,0 +1,13 @@
+[
+  {
+    "Name": "Panadol Extra",
+    "Category": "Analgesic",
+    "Quantity": 10,
+    "ExpiryDate": "2027-12-01",
+    "Description": "Effective for headache and pain",
+    "Status": 0,
+    "DonorId": 1,
+    "CreatedAt": "2026-01-01T00:00:00",
+    "IsDeleted": false
+  }
+]
